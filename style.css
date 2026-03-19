@@ -1,0 +1,116 @@
+.cv-body {
+    background-color: black;
+}
+
+#top-page{
+    font-family: Helvetica;
+    text-align: center;
+}
+
+#top-page :hover {
+    color: blue;
+}
+
+.nav-list {
+    display: inline-flex; 
+    gap: 23%; 
+    list-style-position: outside; 
+    text-overflow: ellipsis; 
+    white-space: nowrap;
+    width: 450px;
+    background-color: white;
+    border-style: dashed;
+    border-radius: 30%;
+}
+
+h1 {
+    color: red;
+    font-weight: bolder;
+    font-size: 100px;
+    font-style: oblique;
+}
+
+h2 {
+    color: teal;
+    font-weight: bolder;
+    font-size: 60px;
+    font-family: Calibri;
+}
+
+h3 {
+    color: red;
+    text-decoration: underline;
+    font-size: 30px;
+}
+
+h4 {
+    color: teal;
+    font-size: 20px;
+    text-decoration: underline;
+}
+
+#my-image {
+    text-align: center;
+}
+
+.profile-image {
+    color: white;
+    font-size: 30px;
+}
+
+#about-me p {
+    color: burlywood;
+}
+
+#about-me ul {
+    color: burlywood;
+    list-style-position: inside;
+    margin-right: 5%;
+}
+
+#about-me ol {
+    color: teal;
+    font-weight: bold;
+    font-size: 20px;
+    list-style-position: inside;
+    margin-right: 5%;
+}
+
+#about-me {
+    text-align: center;
+    font-size: 20px;
+}
+
+#work-experience {
+    font-size: 20px;
+    font-family: lucida sans;
+    margin-top: 80px;
+    font-weight: bolder;
+    font-style: oblique;
+}
+
+#contact-me {
+    text-align: center;
+    font-size: 20px;
+    background-color: beige;
+    padding-top: 5px;
+    padding-bottom: 40px;
+}
+
+.email-me {
+    color: blue;
+    text-decoration: underline;
+}
+
+.email-head {
+    color: black;
+}
+
+#page-end {
+    text-align: center;
+    font-size: 20px;
+}
+
+#page-end :hover {
+    color: white;
+}
